@@ -1,0 +1,20 @@
+{
+  "conditioned": {
+    "branch": "conditioned",
+    "threshold": 0.7,
+    "patients": 24,
+    "dice": 0.5549358871822382,
+    "recall": 0.5012757330172051,
+    "false_positive_voxels": 620.7083333333334,
+    "false_negative_voxels": 1747.4166666666667
+  },
+  "unconditional": {
+    "branch": "unconditional",
+    "threshold": 0.0,
+    "patients": 24,
+    "dice": 0.018374509116541312,
+    "recall": 0.5851667224685736,
+    "false_positive_voxels": 229058.95833333334,
+    "false_negative_voxels": 1526.5416666666667
+  }
+}

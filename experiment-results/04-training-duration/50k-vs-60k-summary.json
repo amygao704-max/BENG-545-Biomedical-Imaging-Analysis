@@ -1,0 +1,51 @@
+{
+  "calibration_patients": 24,
+  "test_patients": 49,
+  "smoothing": "Cubic moving average of continuous scores with replicated edges",
+  "selection": {
+    "50k": {
+      "width": 7,
+      "threshold": 0.25,
+      "patients": 24,
+      "mean_dice": 0.8309956490003493,
+      "mean_iou": 0.7293680780794891,
+      "mean_recall": 0.8297831926815487,
+      "mean_fp": 8486.125,
+      "mean_fn": 14474.458333333334
+    },
+    "60k": {
+      "width": 3,
+      "threshold": 0.3,
+      "patients": 24,
+      "mean_dice": 0.8304507931259266,
+      "mean_iou": 0.731859684984096,
+      "mean_recall": 0.8355364946712914,
+      "mean_fp": 8536.833333333334,
+      "mean_fn": 14177.166666666666
+    }
+  },
+  "test_metrics": {
+    "50k": {
+      "mean_dice": 0.7938302316916105,
+      "mean_iou": 0.6876347803932651,
+      "mean_recall": 0.7666306267111946,
+      "mean_fp": 8716.204081632653,
+      "mean_fn": 24568.816326530614
+    },
+    "60k": {
+      "mean_dice": 0.8067016492580787,
+      "mean_iou": 0.7048686669533379,
+      "mean_recall": 0.7813269406404172,
+      "mean_fp": 8026.632653061224,
+      "mean_fn": 23088.367346938776
+    }
+  },
+  "paired_mean_dice_delta": 0.012871417566468226,
+  "paired_ci95": [
+    0.0040171209699553,
+    0.023553500675219944
+  ],
+  "improved": 36,
+  "worsened": 12,
+  "unchanged": 1
+}

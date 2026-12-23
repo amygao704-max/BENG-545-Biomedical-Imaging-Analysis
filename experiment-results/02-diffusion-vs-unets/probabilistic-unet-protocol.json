@@ -1,0 +1,17 @@
+{
+  "baseline_checkpoint": "refiner-1.pt",
+  "source_protocol": "protocol.json",
+  "noise_sd": 0.25,
+  "noise_seed_base": 17021,
+  "seed": 202012,
+  "steps": 600,
+  "lr": 0.0003,
+  "samples": 8,
+  "latent_dim": 6,
+  "threshold": 0.5,
+  "train_patients": 295,
+  "noise_support": "Nonzero voxels in each standardized MRI channel",
+  "latent_sampling": "Independent prior offsets per sample, shared through slices of each patient",
+  "postprocessing": "None",
+  "precision": "CUDA bfloat16 autocast"
+}

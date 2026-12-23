@@ -1,0 +1,40 @@
+{
+  "selected": {
+    "config": "10x25_mean",
+    "threshold": 0.398,
+    "patients": 24,
+    "mean_dice": 0.6996756566575032,
+    "mean_recall": 0.6953413005202314,
+    "mean_fp": 14402.875,
+    "mean_fn": 25926.458333333332,
+    "mean_interior_fn": 9291.666666666666,
+    "mean_enclosed_interior_fn": 1987.7083333333333,
+    "total_fp": 345669,
+    "paired_delta_vs_baseline": {
+      "dice": {
+        "mean": 0.1229817526446097,
+        "ci95": [
+          0.11630210557070589,
+          0.12901724935693853
+        ]
+      },
+      "interior_fn": {
+        "mean": -11877.875,
+        "ci95": [
+          -15480.982291666665,
+          -8488.316666666668
+        ]
+      },
+      "fp": {
+        "mean": -37.291666666666664,
+        "ci95": [
+          -553.015625,
+          582.1104166666663
+        ]
+      }
+    },
+    "fp_relative_difference": -0.0025824955852310105
+  },
+  "target_total_fp": 346564,
+  "baseline_threshold": 0.7
+}

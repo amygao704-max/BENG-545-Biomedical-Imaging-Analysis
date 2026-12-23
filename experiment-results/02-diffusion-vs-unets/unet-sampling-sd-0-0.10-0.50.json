@@ -1,0 +1,32 @@
+[
+  {
+    "noise_sd": 0.0,
+    "patients": 49,
+    "baseline_dice": 0.8351769644995125,
+    "mean_sample_dice": 0.843701320035117,
+    "best_of_samples_dice": 0.8478879125750794,
+    "worst_sample_dice": 0.839531554251301,
+    "mean_pairwise_dice": 0.980393395131948,
+    "disputed_union_fraction": 0.05574233966822527
+  },
+  {
+    "noise_sd": 0.1,
+    "patients": 49,
+    "baseline_dice": 0.8346935138106346,
+    "mean_sample_dice": 0.8432298491195757,
+    "best_of_samples_dice": 0.8473951007638659,
+    "worst_sample_dice": 0.8389749566511232,
+    "mean_pairwise_dice": 0.9790486042596855,
+    "disputed_union_fraction": 0.05574373233759282
+  },
+  {
+    "noise_sd": 0.5,
+    "patients": 49,
+    "baseline_dice": 0.8186178691067486,
+    "mean_sample_dice": 0.8268984054424324,
+    "best_of_samples_dice": 0.8315858770998157,
+    "worst_sample_dice": 0.8222682561193194,
+    "mean_pairwise_dice": 0.9918163017350801,
+    "disputed_union_fraction": 0.03829625513100503
+  }
+]

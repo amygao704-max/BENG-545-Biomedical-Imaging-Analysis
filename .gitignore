@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+results/
+.archive/
+.venv-gpu/
+data/full/
+
+/data/
+/related files/
+*.pt
+*.npy
+*.nii
+*.nii.gz

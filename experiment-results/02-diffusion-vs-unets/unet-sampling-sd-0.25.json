@@ -1,0 +1,9 @@
+{
+  "patients": 49,
+  "baseline_dice": 0.8317526781893506,
+  "mean_sample_dice": 0.8403049445882136,
+  "best_of_samples_dice": 0.8445928218413372,
+  "worst_sample_dice": 0.8359793448934749,
+  "mean_pairwise_dice": 0.9780124608351259,
+  "disputed_union_fraction": 0.05634480036262955
+}

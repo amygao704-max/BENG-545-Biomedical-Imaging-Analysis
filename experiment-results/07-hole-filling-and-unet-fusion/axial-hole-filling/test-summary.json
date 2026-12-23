@@ -1,0 +1,26 @@
+[
+  {
+    "width": 7,
+    "threshold": 0.25,
+    "max_hole_area": -1,
+    "patients": 49,
+    "dice": 0.7948559456196689,
+    "recall": 0.7681696377986528,
+    "fp": 8744.020408163266,
+    "fn": 24322.73469387755,
+    "enclosed_fn": 0,
+    "baseline_hole_fn_remaining": 0
+  },
+  {
+    "width": 7,
+    "threshold": 0.25,
+    "max_hole_area": 0,
+    "patients": 49,
+    "dice": 0.7938302316916105,
+    "recall": 0.7666306267111946,
+    "fp": 8716.204081632653,
+    "fn": 24568.816326530614,
+    "enclosed_fn": 246.08163265306123,
+    "baseline_hole_fn_remaining": 246.08163265306123
+  }
+]

@@ -1,0 +1,16 @@
+#!/bin/bash
+#SBATCH --job-name=brats-mri-refine
+#SBATCH --partition=gpu,gpu_h100
+#SBATCH --gpus=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=12G
+#SBATCH --time=00:20:00
+#SBATCH --output=results/brats-mri-refiner-%j.log
+set -euo pipefail
+module load PyTorch/2.7.1-foss-2024a-CUDA-12.6.0 matplotlib/3.9.2-gfbf-2024a
+export PYTHONNOUSERSITE=1 OMP_NUM_THREADS="${SLURM_CPUS_PER_TASK:-2}" MPLBACKEND=Agg
+export MPLCONFIGDIR="${TMPDIR:-/tmp}/brats-mpl-${SLURM_JOB_ID}"
+rule=${1:?Pass the hole calibration selection.json}
+shift
+exec .venv-gpu/bin/python -Bu scripts/tune_brats_mri_refiner.py "$rule" "results/brats-mri-refiner-${SLURM_JOB_ID}" "$@"

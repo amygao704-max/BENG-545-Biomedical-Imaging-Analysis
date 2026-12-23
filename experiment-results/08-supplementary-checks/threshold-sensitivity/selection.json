@@ -1,0 +1,20 @@
+{
+  "conditioned": {
+    "branch": "conditioned",
+    "threshold": 0.725,
+    "patients": 24,
+    "dice": 0.583307559845748,
+    "recall": 0.5059895939508579,
+    "fp": 11035.5,
+    "fn": 43702.916666666664
+  },
+  "unconditional": {
+    "branch": "unconditional",
+    "threshold": 0.2,
+    "patients": 24,
+    "dice": 0.02055761368396874,
+    "recall": 0.2754071682589794,
+    "fp": 2272946.375,
+    "fn": 66452.0
+  }
+}

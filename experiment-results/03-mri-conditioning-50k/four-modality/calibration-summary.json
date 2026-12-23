@@ -1,0 +1,50 @@
+[
+  {
+    "threshold": 0.0,
+    "patients": 24,
+    "mean_dice": 0.03546669940059629,
+    "median_dice": 0.026818822319845725,
+    "mean_iou": 0.0181790045499729,
+    "mean_recall": 0.8942647305792627
+  },
+  {
+    "threshold": 0.5,
+    "patients": 24,
+    "mean_dice": 0.39871377068292974,
+    "median_dice": 0.3965018448839519,
+    "mean_iou": 0.26338092910568595,
+    "mean_recall": 0.6555124207461466
+  },
+  {
+    "threshold": 0.55,
+    "patients": 24,
+    "mean_dice": 0.46845465643193984,
+    "median_dice": 0.49308500992103366,
+    "mean_iou": 0.3231952084656136,
+    "mean_recall": 0.6289359186808734
+  },
+  {
+    "threshold": 0.6,
+    "patients": 24,
+    "mean_dice": 0.5260734684996865,
+    "median_dice": 0.5670473894491409,
+    "mean_iou": 0.37559963589875495,
+    "mean_recall": 0.599355349033528
+  },
+  {
+    "threshold": 0.65,
+    "patients": 24,
+    "mean_dice": 0.5652848318594479,
+    "median_dice": 0.6285719628188392,
+    "mean_iou": 0.41247310714458923,
+    "mean_recall": 0.5657975155716891
+  },
+  {
+    "threshold": 0.7,
+    "patients": 24,
+    "mean_dice": 0.582922267165531,
+    "median_dice": 0.6374699914239645,
+    "mean_iou": 0.4286224625595467,
+    "mean_recall": 0.5273114553452433
+  }
+]

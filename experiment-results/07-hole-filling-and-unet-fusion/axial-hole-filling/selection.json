@@ -1,0 +1,14 @@
+{
+  "width": 7,
+  "threshold": 0.25,
+  "max_hole_area": -1,
+  "patients": 24,
+  "dice": 0.8312393062132837,
+  "recall": 0.8302954619270164,
+  "fp": 8506.625,
+  "fn": 14399.833333333334,
+  "enclosed_fn": 0,
+  "baseline_hole_fn_remaining": 0,
+  "checkpoint": "emasavedmodel_0.9999_049999.pt",
+  "source_protocol": "protocol.json"
+}
